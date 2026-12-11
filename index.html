@@ -1887,7 +1887,7 @@ drawSide();drawLib();
   }
   drawSide();drawLib();
   const own=lib.length;
-  if(!busy)msg(own?'Pronto. Tens '+own+(own===1?' música':' músicas')+' na biblioteca. Arrasta uma para um deck ou liga o Automix.':'Pronto. Põe música na pasta Música › Pista DJ ou segue uma pasta tua na barra da esquerda.');
+  if(!busy)msg(own?'Pronto. Tens '+own+(own===1?' música':' músicas')+' na biblioteca. '+(WEB?'Toca em A ou B numa música, ou liga o Automix.':'Arrasta uma para um deck ou liga o Automix.'):WEB?'Pronto. Toca em Menu › Adicionar músicas para começar.':'Pronto. Põe música na pasta Música › Pista DJ ou segue uma pasta tua na barra da esquerda.');
   sync();
 })();
 }
